@@ -1,0 +1,602 @@
+[
+{
+"name": "/3/using/windows.html",
+"unique_exits": "21151",
+"total_exits": "23500",
+"exit_rate": ""
+},
+{
+"name": "/3/builtins/stdtypes.html",
+"unique_exits": "7820",
+"total_exits": "10397",
+"exit_rate": ""
+},
+{
+"name": "/3/builtins/functions.html",
+"unique_exits": "6704",
+"total_exits": "8451",
+"exit_rate": ""
+},
+{
+"name": "/3/",
+"unique_exits": "5810",
+"total_exits": "6530",
+"exit_rate": ""
+},
+{
+"name": "/3/using/cmdline.html",
+"unique_exits": "5443",
+"total_exits": "7077",
+"exit_rate": ""
+},
+{
+"name": "/3/library/os.html",
+"unique_exits": "5004",
+"total_exits": "6188",
+"exit_rate": ""
+},
+{
+"name": "/3/library/json.html",
+"unique_exits": "4558",
+"total_exits": "5589",
+"exit_rate": ""
+},
+{
+"name": "/3/library/re.html",
+"unique_exits": "4336",
+"total_exits": "5129",
+"exit_rate": ""
+},
+{
+"name": "/3/library/idle.html",
+"unique_exits": "4132",
+"total_exits": "4735",
+"exit_rate": ""
+},
+{
+"name": "/3/library/subprocess.html",
+"unique_exits": "4114",
+"total_exits": "4779",
+"exit_rate": ""
+},
+{
+"name": "/3/library/sys.html",
+"unique_exits": "3763",
+"total_exits": "4402",
+"exit_rate": ""
+},
+{
+"name": "/3/library/venv.html",
+"unique_exits": "3012",
+"total_exits": "3265",
+"exit_rate": ""
+},
+{
+"name": "/3/library/pathlib.html",
+"unique_exits": "2992",
+"total_exits": "3346",
+"exit_rate": ""
+},
+{
+"name": "/3/library/io.html",
+"unique_exits": "2900",
+"total_exits": "3274",
+"exit_rate": ""
+},
+{
+"name": "/3/library/datetime.html",
+"unique_exits": "2760",
+"total_exits": "3091",
+"exit_rate": ""
+},
+{
+"name": "/3/library/sqlite3.html",
+"unique_exits": "2360",
+"total_exits": "2560",
+"exit_rate": ""
+},
+{
+"name": "/3/library/zipfile.html",
+"unique_exits": "2347",
+"total_exits": "2534",
+"exit_rate": ""
+},
+{
+"name": "/3/library/codecs.html",
+"unique_exits": "2322",
+"total_exits": "2548",
+"exit_rate": ""
+},
+{
+"name": "/3/tutorial/datastructures.html",
+"unique_exits": "2162",
+"total_exits": "2328",
+"exit_rate": ""
+},
+{
+"name": "/3/library/asyncio-task.html",
+"unique_exits": "2096",
+"total_exits": "2290",
+"exit_rate": ""
+},
+{
+"name": "/3/reference/import.html",
+"unique_exits": "1883",
+"total_exits": "2006",
+"exit_rate": ""
+},
+{
+"name": "/3/builtins/exceptions.html",
+"unique_exits": "1822",
+"total_exits": "1945",
+"exit_rate": ""
+},
+{
+"name": "/3/tutorial/",
+"unique_exits": "1772",
+"total_exits": "2316",
+"exit_rate": ""
+},
+{
+"name": "/3/reference/expressions.html",
+"unique_exits": "1724",
+"total_exits": "1837",
+"exit_rate": ""
+},
+{
+"name": "/3/tutorial/index.html",
+"unique_exits": "1630",
+"total_exits": "1866",
+"exit_rate": ""
+},
+{
+"name": "/3/tutorial/modules.html",
+"unique_exits": "1594",
+"total_exits": "1686",
+"exit_rate": ""
+},
+{
+"name": "/3/library/os.path.html",
+"unique_exits": "1573",
+"total_exits": "1659",
+"exit_rate": ""
+},
+{
+"name": "/3/library/hashlib.html",
+"unique_exits": "1447",
+"total_exits": "1530",
+"exit_rate": ""
+},
+{
+"name": "/3/library/csv.html",
+"unique_exits": "1424",
+"total_exits": "1522",
+"exit_rate": ""
+},
+{
+"name": "/3/library/threading.html",
+"unique_exits": "1421",
+"total_exits": "1506",
+"exit_rate": ""
+},
+{
+"name": "/3/library/http.server.html",
+"unique_exits": "1416",
+"total_exits": "1495",
+"exit_rate": ""
+},
+{
+"name": "/3/library/time.html",
+"unique_exits": "1404",
+"total_exits": "1498",
+"exit_rate": ""
+},
+{
+"name": "/3/library/urllib.request.html",
+"unique_exits": "1403",
+"total_exits": "1484",
+"exit_rate": ""
+},
+{
+"name": "/3/reference/lexical_analysis.html",
+"unique_exits": "1351",
+"total_exits": "1442",
+"exit_rate": ""
+},
+{
+"name": "/3/library/ast.html",
+"unique_exits": "1324",
+"total_exits": "1400",
+"exit_rate": ""
+},
+{
+"name": "/3/tutorial/controlflow.html",
+"unique_exits": "1240",
+"total_exits": "1395",
+"exit_rate": ""
+},
+{
+"name": "/3/library/unittest.mock.html",
+"unique_exits": "1229",
+"total_exits": "1264",
+"exit_rate": ""
+},
+{
+"name": "/3/library/urllib.parse.html",
+"unique_exits": "1193",
+"total_exits": "1257",
+"exit_rate": ""
+},
+{
+"name": "/3/library/concurrent.futures.html",
+"unique_exits": "1178",
+"total_exits": "1291",
+"exit_rate": ""
+},
+{
+"name": "/3/reference/simple_stmts.html",
+"unique_exits": "1165",
+"total_exits": "1224",
+"exit_rate": ""
+},
+{
+"name": "/3/library/multiprocessing.html",
+"unique_exits": "1153",
+"total_exits": "1256",
+"exit_rate": ""
+},
+{
+"name": "/3/library/socket.html",
+"unique_exits": "1150",
+"total_exits": "1221",
+"exit_rate": ""
+},
+{
+"name": "/3/library/argparse.html",
+"unique_exits": "1135",
+"total_exits": "1187",
+"exit_rate": ""
+},
+{
+"name": "/3/tutorial/introduction.html",
+"unique_exits": "1132",
+"total_exits": "1223",
+"exit_rate": ""
+},
+{
+"name": "/3/reference/datamodel.html",
+"unique_exits": "1121",
+"total_exits": "1176",
+"exit_rate": ""
+},
+{
+"name": "/3/library/tkinter.html",
+"unique_exits": "1074",
+"total_exits": "1165",
+"exit_rate": ""
+},
+{
+"name": "/3/tutorial/errors.html",
+"unique_exits": "1068",
+"total_exits": "1099",
+"exit_rate": ""
+},
+{
+"name": "/3/library/importlib.html",
+"unique_exits": "1067",
+"total_exits": "1105",
+"exit_rate": ""
+},
+{
+"name": "/3/library/random.html",
+"unique_exits": "1050",
+"total_exits": "1119",
+"exit_rate": ""
+},
+{
+"name": "/3/library/math.html",
+"unique_exits": "999",
+"total_exits": "1035",
+"exit_rate": ""
+},
+{
+"name": "/3/library/xml.etree.elementtree.html",
+"unique_exits": "997",
+"total_exits": "1035",
+"exit_rate": ""
+},
+{
+"name": "/3/reference/compound_stmts.html",
+"unique_exits": "977",
+"total_exits": "1007",
+"exit_rate": ""
+},
+{
+"name": "/3/search.html",
+"unique_exits": "970",
+"total_exits": "1120",
+"exit_rate": ""
+},
+{
+"name": "/3/library/py_compile.html",
+"unique_exits": "905",
+"total_exits": "940",
+"exit_rate": ""
+},
+{
+"name": "/3/library/typing.html",
+"unique_exits": "903",
+"total_exits": "1000",
+"exit_rate": ""
+},
+{
+"name": "/3/library/string.html",
+"unique_exits": "881",
+"total_exits": "909",
+"exit_rate": ""
+},
+{
+"name": "/3/library/logging.html",
+"unique_exits": "877",
+"total_exits": "911",
+"exit_rate": ""
+},
+{
+"name": "/3/library/collections.html",
+"unique_exits": "853",
+"total_exits": "911",
+"exit_rate": ""
+},
+{
+"name": "/3/library/decimal.html",
+"unique_exits": "850",
+"total_exits": "877",
+"exit_rate": ""
+},
+{
+"name": "/3/library/tempfile.html",
+"unique_exits": "845",
+"total_exits": "872",
+"exit_rate": ""
+},
+{
+"name": "/3/library/unittest.html",
+"unique_exits": "842",
+"total_exits": "881",
+"exit_rate": ""
+},
+{
+"name": "/3/library/shutil.html",
+"unique_exits": "826",
+"total_exits": "836",
+"exit_rate": ""
+},
+{
+"name": "/3/library/ctypes.html",
+"unique_exits": "779",
+"total_exits": "803",
+"exit_rate": ""
+},
+{
+"name": "/3/tutorial/inputoutput.html",
+"unique_exits": "779",
+"total_exits": "820",
+"exit_rate": ""
+},
+{
+"name": "/3/library/index.html",
+"unique_exits": "759",
+"total_exits": "827",
+"exit_rate": ""
+},
+{
+"name": "/3/library/dataclasses.html",
+"unique_exits": "745",
+"total_exits": "772",
+"exit_rate": ""
+},
+{
+"name": "/3/library/sys_path_init.html",
+"unique_exits": "723",
+"total_exits": "745",
+"exit_rate": ""
+},
+{
+"name": "/3/howto/sorting.html",
+"unique_exits": "701",
+"total_exits": "729",
+"exit_rate": ""
+},
+{
+"name": "/3/library/unicodedata.html",
+"unique_exits": "692",
+"total_exits": "703",
+"exit_rate": ""
+},
+{
+"name": "/3/tutorial/classes.html",
+"unique_exits": "672",
+"total_exits": "706",
+"exit_rate": ""
+},
+{
+"name": "/3/library/turtle.html",
+"unique_exits": "638",
+"total_exits": "730",
+"exit_rate": ""
+},
+{
+"name": "/3/tutorial/floatingpoint.html",
+"unique_exits": "598",
+"total_exits": "607",
+"exit_rate": ""
+},
+{
+"name": "/3/library/base64.html",
+"unique_exits": "595",
+"total_exits": "599",
+"exit_rate": ""
+},
+{
+"name": "/3/library/html.html",
+"unique_exits": "594",
+"total_exits": "614",
+"exit_rate": ""
+},
+{
+"name": "/3/library/difflib.html",
+"unique_exits": "560",
+"total_exits": "570",
+"exit_rate": ""
+},
+{
+"name": "/3/glossary.html",
+"unique_exits": "552",
+"total_exits": "575",
+"exit_rate": ""
+},
+{
+"name": "/3/library/struct.html",
+"unique_exits": "542",
+"total_exits": "558",
+"exit_rate": ""
+},
+{
+"name": "/3/howto/unicode.html",
+"unique_exits": "529",
+"total_exits": "544",
+"exit_rate": ""
+},
+{
+"name": "/3/library/ssl.html",
+"unique_exits": "507",
+"total_exits": "516",
+"exit_rate": ""
+},
+{
+"name": "/3/tutorial/interpreter.html",
+"unique_exits": "459",
+"total_exits": "524",
+"exit_rate": ""
+},
+{
+"name": "/3/library/zoneinfo.html",
+"unique_exits": "456",
+"total_exits": "464",
+"exit_rate": ""
+},
+{
+"name": "/3/library/hmac.html",
+"unique_exits": "448",
+"total_exits": "455",
+"exit_rate": ""
+},
+{
+"name": "/3/library/itertools.html",
+"unique_exits": "419",
+"total_exits": "511",
+"exit_rate": ""
+},
+{
+"name": "/3/library/html.parser.html",
+"unique_exits": "416",
+"total_exits": "420",
+"exit_rate": ""
+},
+{
+"name": "/3/library/fcntl.html",
+"unique_exits": "409",
+"total_exits": "410",
+"exit_rate": ""
+},
+{
+"name": "/3/library/pickle.html",
+"unique_exits": "406",
+"total_exits": "410",
+"exit_rate": ""
+},
+{
+"name": "/3/library/site.html",
+"unique_exits": "403",
+"total_exits": "401",
+"exit_rate": ""
+},
+{
+"name": "/3/tutorial/venv.html",
+"unique_exits": "401",
+"total_exits": "416",
+"exit_rate": ""
+},
+{
+"name": "/3/library/functools.html",
+"unique_exits": "398",
+"total_exits": "408",
+"exit_rate": ""
+},
+{
+"name": "/3/library/__main__.html",
+"unique_exits": "388",
+"total_exits": "394",
+"exit_rate": ""
+},
+{
+"name": "/3/library/signal.html",
+"unique_exits": "386",
+"total_exits": "389",
+"exit_rate": ""
+},
+{
+"name": "/3/library/secrets.html",
+"unique_exits": "377",
+"total_exits": "382",
+"exit_rate": ""
+},
+{
+"name": "/3/library/asyncio-sync.html",
+"unique_exits": "375",
+"total_exits": "377",
+"exit_rate": ""
+},
+{
+"name": "/3/library/asyncio-eventloop.html",
+"unique_exits": "372",
+"total_exits": "378",
+"exit_rate": ""
+},
+{
+"name": "/3/library/zlib.html",
+"unique_exits": "367",
+"total_exits": "376",
+"exit_rate": ""
+},
+{
+"name": "/3/library/urllib.error.html",
+"unique_exits": "343",
+"total_exits": "343",
+"exit_rate": ""
+},
+{
+"name": "/3/library/copy.html",
+"unique_exits": "342",
+"total_exits": "343",
+"exit_rate": ""
+},
+{
+"name": "/3/library/asyncio.html",
+"unique_exits": "337",
+"total_exits": "436",
+"exit_rate": ""
+},
+{
+"name": "/3/faq/programming.html",
+"unique_exits": "331",
+"total_exits": "338",
+"exit_rate": ""
+},
+{
+"name": "/3/reference/executionmodel.html",
+"unique_exits": "329",
+"total_exits": "332",
+"exit_rate": ""
+}
+]
