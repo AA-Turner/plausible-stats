@@ -1,0 +1,506 @@
+[
+{
+"name": "Direct / None",
+"visitors": "1731",
+"bounce_rate": "88",
+"visit_duration": "47"
+},
+{
+"name": "Google",
+"visitors": "475",
+"bounce_rate": "82",
+"visit_duration": "67"
+},
+{
+"name": "pypi.org",
+"visitors": "457",
+"bounce_rate": "74",
+"visit_duration": "80"
+},
+{
+"name": "jupyter.org",
+"visitors": "151",
+"bounce_rate": "84",
+"visit_duration": "28"
+},
+{
+"name": "pip.pypa.io",
+"visitors": "95",
+"bounce_rate": "73",
+"visit_duration": "96"
+},
+{
+"name": "docs.python.org",
+"visitors": "92",
+"bounce_rate": "67",
+"visit_duration": "93"
+},
+{
+"name": "Bing",
+"visitors": "47",
+"bounce_rate": "94",
+"visit_duration": "40"
+},
+{
+"name": "DuckDuckGo",
+"visitors": "41",
+"bounce_rate": "75",
+"visit_duration": "159"
+},
+{
+"name": "GitHub",
+"visitors": "30",
+"bounce_rate": "74",
+"visit_duration": "113"
+},
+{
+"name": "chatgpt.com",
+"visitors": "24",
+"bounce_rate": "90",
+"visit_duration": "62"
+},
+{
+"name": "Brave",
+"visitors": "17",
+"bounce_rate": "78",
+"visit_duration": "117"
+},
+{
+"name": "test.pypi.org",
+"visitors": "17",
+"bounce_rate": "89",
+"visit_duration": "46"
+},
+{
+"name": "docs.pypi.org",
+"visitors": "15",
+"bounce_rate": "42",
+"visit_duration": "256"
+},
+{
+"name": "huggingface.co",
+"visitors": "12",
+"bounce_rate": "71",
+"visit_duration": "69"
+},
+{
+"name": "Yandex",
+"visitors": "11",
+"bounce_rate": "83",
+"visit_duration": "35"
+},
+{
+"name": "docs.astral.sh",
+"visitors": "11",
+"bounce_rate": "91",
+"visit_duration": "211"
+},
+{
+"name": "clipsai.com",
+"visitors": "10",
+"bounce_rate": "80",
+"visit_duration": "25"
+},
+{
+"name": "Ecosia",
+"visitors": "8",
+"bounce_rate": "88",
+"visit_duration": "59"
+},
+{
+"name": "peps.python.org",
+"visitors": "7",
+"bounce_rate": "71",
+"visit_duration": "12"
+},
+{
+"name": "python.org",
+"visitors": "5",
+"bounce_rate": "60",
+"visit_duration": "98"
+},
+{
+"name": "pypa.io",
+"visitors": "4",
+"bounce_rate": "25",
+"visit_duration": "193"
+},
+{
+"name": "Yahoo!",
+"visitors": "3",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "blog.pantsbuild.org",
+"visitors": "3",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "devguide.python.org",
+"visitors": "3",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "discuss.python.org",
+"visitors": "3",
+"bounce_rate": "33",
+"visit_duration": "1415"
+},
+{
+"name": "forums.steinberg.net",
+"visitors": "3",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "roadmap.sh",
+"visitors": "3",
+"bounce_rate": "75",
+"visit_duration": "40"
+},
+{
+"name": "Reddit",
+"visitors": "2",
+"bounce_rate": "50",
+"visit_duration": "326"
+},
+{
+"name": "build.pypa.io",
+"visitors": "2",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "dev.pypi.org",
+"visitors": "2",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "docs.ansible.com",
+"visitors": "2",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "docs.pytest.org",
+"visitors": "2",
+"bounce_rate": "50",
+"visit_duration": "22"
+},
+{
+"name": "duck.ai",
+"visitors": "2",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "hatch.pypa.io",
+"visitors": "2",
+"bounce_rate": "67",
+"visit_duration": "18"
+},
+{
+"name": "post_page---------------------------",
+"visitors": "2",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "scipy.org",
+"visitors": "2",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "Amazon",
+"visitors": "1",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "Baidu",
+"visitors": "1",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "LinkedIn",
+"visitors": "1",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "Perplexity",
+"visitors": "1",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "Youtube",
+"visitors": "1",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "agarhouse.com",
+"visitors": "1",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "app.readthedocs.org",
+"visitors": "1",
+"bounce_rate": "0",
+"visit_duration": "80"
+},
+{
+"name": "biogeme.epfl.ch",
+"visitors": "1",
+"bounce_rate": "0",
+"visit_duration": "212"
+},
+{
+"name": "blog.streamlit.io",
+"visitors": "1",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "browse.library.kiwix.org",
+"visitors": "1",
+"bounce_rate": "0",
+"visit_duration": "8"
+},
+{
+"name": "builtin.com",
+"visitors": "1",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "cantera.org",
+"visitors": "1",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "cnblogs.com",
+"visitors": "1",
+"bounce_rate": "0",
+"visit_duration": "137"
+},
+{
+"name": "community.spiceworks.com",
+"visitors": "1",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "connector-openai-deep-research.web-sandbox.oaiusercontent.com",
+"visitors": "1",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "courses.edx.org",
+"visitors": "1",
+"bounce_rate": "50",
+"visit_duration": "180"
+},
+{
+"name": "cython.readthedocs.io",
+"visitors": "1",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "d2l.sdbor.edu",
+"visitors": "1",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "d2lr6agm576upe.cloudfront.net",
+"visitors": "1",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "databites.app.p01.az.services.corp",
+"visitors": "1",
+"bounce_rate": "0",
+"visit_duration": "6"
+},
+{
+"name": "developer-service.blog",
+"visitors": "1",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "devops-kb.is-a.dev",
+"visitors": "1",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "django-environ.readthedocs.io",
+"visitors": "1",
+"bounce_rate": "0",
+"visit_duration": "15"
+},
+{
+"name": "docs.pytorch.org",
+"visitors": "1",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "freecodecamp.org",
+"visitors": "1",
+"bounce_rate": "0",
+"visit_duration": "18"
+},
+{
+"name": "jinja.palletsprojects.com",
+"visitors": "1",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "jupyter.ost.ch",
+"visitors": "1",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "link.wtturl.cn",
+"visitors": "1",
+"bounce_rate": "0",
+"visit_duration": "94"
+},
+{
+"name": "lwn.net",
+"visitors": "1",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "note.nkmk.me",
+"visitors": "1",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "openai",
+"visitors": "1",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "panel.holoviz.org",
+"visitors": "1",
+"bounce_rate": "0",
+"visit_duration": "41"
+},
+{
+"name": "pippin.amazon.dev",
+"visitors": "1",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "pipx.pypa.io",
+"visitors": "1",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "post_page-----ebabd95bb532-----------------------------------------",
+"visitors": "1",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "psychopy.org",
+"visitors": "1",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "py4e.com",
+"visitors": "1",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "pylenin.com",
+"visitors": "1",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "pypi-org.translate.goog",
+"visitors": "1",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "pypistats.org",
+"visitors": "1",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "python.readthedocs.io",
+"visitors": "1",
+"bounce_rate": "0",
+"visit_duration": "2618"
+},
+{
+"name": "quantumai.google",
+"visitors": "1",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "qutebrowser.org",
+"visitors": "1",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "rtings.com",
+"visitors": "1",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "setuptools.pypa.io",
+"visitors": "1",
+"bounce_rate": "0",
+"visit_duration": "839"
+},
+{
+"name": "sierralearn.local",
+"visitors": "1",
+"bounce_rate": "0",
+"visit_duration": "27"
+},
+{
+"name": "temporal.talentlms.com",
+"visitors": "1",
+"bounce_rate": "100",
+"visit_duration": "0"
+},
+{
+"name": "uv.oaix.tech",
+"visitors": "1",
+"bounce_rate": "67",
+"visit_duration": "23"
+}
+]
