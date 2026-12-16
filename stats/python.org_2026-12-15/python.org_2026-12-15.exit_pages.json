@@ -1,0 +1,602 @@
+[
+{
+"name": "/downloads/",
+"unique_exits": "132897",
+"total_exits": "152279",
+"exit_rate": "46.8"
+},
+{
+"name": "/",
+"unique_exits": "70680",
+"total_exits": "79495",
+"exit_rate": "44.9"
+},
+{
+"name": "/downloads/windows/",
+"unique_exits": "68802",
+"total_exits": "76757",
+"exit_rate": "55.2"
+},
+{
+"name": "/downloads/release/pymanager-265/",
+"unique_exits": "56686",
+"total_exits": "60300",
+"exit_rate": "62.4"
+},
+{
+"name": "/downloads/release/python-3153/",
+"unique_exits": "40902",
+"total_exits": "43583",
+"exit_rate": "41.6"
+},
+{
+"name": "/downloads/release/python-31411/",
+"unique_exits": "7700",
+"total_exits": "8396",
+"exit_rate": "45.4"
+},
+{
+"name": "/downloads/macos/",
+"unique_exits": "6827",
+"total_exits": "7378",
+"exit_rate": "62.5"
+},
+{
+"name": "/downloads/release/python-31210/",
+"unique_exits": "6511",
+"total_exits": "7348",
+"exit_rate": "52.0"
+},
+{
+"name": "/downloads/release/python-31216/",
+"unique_exits": "4751",
+"total_exits": "5109",
+"exit_rate": "34.9"
+},
+{
+"name": "/search/",
+"unique_exits": "3852",
+"total_exits": "4274",
+"exit_rate": "27.7"
+},
+{
+"name": "/downloads/release/python-3119/",
+"unique_exits": "3562",
+"total_exits": "4053",
+"exit_rate": "48.8"
+},
+{
+"name": "/about/gettingstarted/",
+"unique_exits": "3446",
+"total_exits": "3747",
+"exit_rate": "58.2"
+},
+{
+"name": "/downloads/release/python-3120/",
+"unique_exits": "3294",
+"total_exits": "3592",
+"exit_rate": "40.8"
+},
+{
+"name": "/downloads/release/python-31318/",
+"unique_exits": "3273",
+"total_exits": "3484",
+"exit_rate": "31.5"
+},
+{
+"name": "/doc/",
+"unique_exits": "2303",
+"total_exits": "2616",
+"exit_rate": "42.2"
+},
+{
+"name": "/downloads/release/python-31317/",
+"unique_exits": "2303",
+"total_exits": "2534",
+"exit_rate": "50.4"
+},
+{
+"name": "/downloads/release/python-31118/",
+"unique_exits": "2202",
+"total_exits": "2347",
+"exit_rate": "34.4"
+},
+{
+"name": "/downloads/release/python-3160a2/",
+"unique_exits": "1964",
+"total_exits": "2044",
+"exit_rate": "31.1"
+},
+{
+"name": "/psf-landing/",
+"unique_exits": "1659",
+"total_exits": "1769",
+"exit_rate": "28.7"
+},
+{
+"name": "/downloads/release/python-3110/",
+"unique_exits": "1570",
+"total_exits": "1709",
+"exit_rate": "40.5"
+},
+{
+"name": "/downloads/release/python-3130/",
+"unique_exits": "1533",
+"total_exits": "1654",
+"exit_rate": "40.5"
+},
+{
+"name": "/about/",
+"unique_exits": "1458",
+"total_exits": "1583",
+"exit_rate": "26.5"
+},
+{
+"name": "/downloads/release/python-3152/",
+"unique_exits": "1196",
+"total_exits": "1266",
+"exit_rate": "43.6"
+},
+{
+"name": "/downloads/release/pymanager-264/",
+"unique_exits": "1129",
+"total_exits": "1242",
+"exit_rate": "85.1"
+},
+{
+"name": "/jobs/",
+"unique_exits": "1111",
+"total_exits": "1226",
+"exit_rate": "41.0"
+},
+{
+"name": "/downloads/release/python-3140/",
+"unique_exits": "1099",
+"total_exits": "1171",
+"exit_rate": "37.3"
+},
+{
+"name": "/shell/",
+"unique_exits": "1060",
+"total_exits": "1152",
+"exit_rate": "64.7"
+},
+{
+"name": "/downloads/release/python-3100/",
+"unique_exits": "1039",
+"total_exits": "1108",
+"exit_rate": "38.6"
+},
+{
+"name": "/downloads/source/",
+"unique_exits": "953",
+"total_exits": "1011",
+"exit_rate": "40.9"
+},
+{
+"name": "/downloads/release/python-31011/",
+"unique_exits": "939",
+"total_exits": "1084",
+"exit_rate": "52.8"
+},
+{
+"name": "/downloads/release/python-3810/",
+"unique_exits": "935",
+"total_exits": "1060",
+"exit_rate": "50.0"
+},
+{
+"name": "/getit/windows/",
+"unique_exits": "905",
+"total_exits": "964",
+"exit_rate": "54.3"
+},
+{
+"name": "/downloads/release/python-31022/",
+"unique_exits": "872",
+"total_exits": "903",
+"exit_rate": "31.2"
+},
+{
+"name": "/downloads/android/",
+"unique_exits": "780",
+"total_exits": "873",
+"exit_rate": "41.6"
+},
+{
+"name": "/community/",
+"unique_exits": "758",
+"total_exits": "779",
+"exit_rate": "28.0"
+},
+{
+"name": "/downloads/release/python-31311/",
+"unique_exits": "554",
+"total_exits": "622",
+"exit_rate": "43.7"
+},
+{
+"name": "/downloads/release/python-31410/",
+"unique_exits": "533",
+"total_exits": "604",
+"exit_rate": "47.3"
+},
+{
+"name": "/getit/",
+"unique_exits": "517",
+"total_exits": "532",
+"exit_rate": "45.8"
+},
+{
+"name": "/downloads/release/python-3150/",
+"unique_exits": "513",
+"total_exits": "553",
+"exit_rate": "42.2"
+},
+{
+"name": "/downloads/release/python-3160a3/",
+"unique_exits": "488",
+"total_exits": "505",
+"exit_rate": "31.3"
+},
+{
+"name": "/blogs/",
+"unique_exits": "479",
+"total_exits": "513",
+"exit_rate": "31.6"
+},
+{
+"name": "/about/apps/",
+"unique_exits": "453",
+"total_exits": "478",
+"exit_rate": "40.5"
+},
+{
+"name": "/downloads/release/python-3148/",
+"unique_exits": "391",
+"total_exits": "413",
+"exit_rate": "46.0"
+},
+{
+"name": "/downloads/release/python-390/",
+"unique_exits": "350",
+"total_exits": "377",
+"exit_rate": "36.4"
+},
+{
+"name": "/downloads/release/python-380/",
+"unique_exits": "332",
+"total_exits": "362",
+"exit_rate": "40.6"
+},
+{
+"name": "/downloads/release/python-3147/",
+"unique_exits": "330",
+"total_exits": "353",
+"exit_rate": "39.9"
+},
+{
+"name": "/downloads/release/python-3128/",
+"unique_exits": "324",
+"total_exits": "369",
+"exit_rate": "44.1"
+},
+{
+"name": "/download/other/",
+"unique_exits": "292",
+"total_exits": "310",
+"exit_rate": "41.3"
+},
+{
+"name": "/downloads/release/python-3820/",
+"unique_exits": "281",
+"total_exits": "293",
+"exit_rate": "37.4"
+},
+{
+"name": "/downloads/release/python-31312/",
+"unique_exits": "266",
+"total_exits": "290",
+"exit_rate": "48.1"
+},
+{
+"name": "/downloads/release/python-3913/",
+"unique_exits": "261",
+"total_exits": "292",
+"exit_rate": "51.8"
+},
+{
+"name": "/downloads/release/python-3129/",
+"unique_exits": "259",
+"total_exits": "291",
+"exit_rate": "51.5"
+},
+{
+"name": "/doc/versions/",
+"unique_exits": "257",
+"total_exits": "276",
+"exit_rate": "60.5"
+},
+{
+"name": "/downloads/release/python-3106/",
+"unique_exits": "235",
+"total_exits": "269",
+"exit_rate": "45.3"
+},
+{
+"name": "/downloads/release/python-3139/",
+"unique_exits": "232",
+"total_exits": "251",
+"exit_rate": "45.8"
+},
+{
+"name": "/downloads/release/python-3123/",
+"unique_exits": "230",
+"total_exits": "251",
+"exit_rate": "44.0"
+},
+{
+"name": "/downloads/release/python-31314/",
+"unique_exits": "218",
+"total_exits": "238",
+"exit_rate": "47.6"
+},
+{
+"name": "/downloads/release/python-2718/",
+"unique_exits": "209",
+"total_exits": "226",
+"exit_rate": "80.7"
+},
+{
+"name": "/downloads/release/python-31316/",
+"unique_exits": "204",
+"total_exits": "217",
+"exit_rate": "42.8"
+},
+{
+"name": "/success-stories/",
+"unique_exits": "204",
+"total_exits": "212",
+"exit_rate": "22.6"
+},
+{
+"name": "/downloads/release/python-3925/",
+"unique_exits": "203",
+"total_exits": "213",
+"exit_rate": "35.0"
+},
+{
+"name": "/downloads/release/python-3127/",
+"unique_exits": "192",
+"total_exits": "205",
+"exit_rate": "49.6"
+},
+{
+"name": "/downloads/release/python-3143/",
+"unique_exits": "188",
+"total_exits": "205",
+"exit_rate": "36.8"
+},
+{
+"name": "/downloads/release/python-3122/",
+"unique_exits": "180",
+"total_exits": "197",
+"exit_rate": "47.7"
+},
+{
+"name": "/downloads/ios/",
+"unique_exits": "179",
+"total_exits": "191",
+"exit_rate": "38.8"
+},
+{
+"name": "/events/",
+"unique_exits": "174",
+"total_exits": "200",
+"exit_rate": "33.1"
+},
+{
+"name": "/download/releases/",
+"unique_exits": "173",
+"total_exits": "178",
+"exit_rate": "18.8"
+},
+{
+"name": "/downloads/release/python-3131/",
+"unique_exits": "169",
+"total_exits": "180",
+"exit_rate": "44.4"
+},
+{
+"name": "/community/logos/",
+"unique_exits": "167",
+"total_exits": "186",
+"exit_rate": "63.3"
+},
+{
+"name": "/downloads/release/python-370/",
+"unique_exits": "164",
+"total_exits": "190",
+"exit_rate": "39.6"
+},
+{
+"name": "/downloads/release/python-31313/",
+"unique_exits": "157",
+"total_exits": "165",
+"exit_rate": "44.6"
+},
+{
+"name": "/downloads/release/python-31315/",
+"unique_exits": "154",
+"total_exits": "173",
+"exit_rate": "47.0"
+},
+{
+"name": "/downloads/release/python-3135/",
+"unique_exits": "152",
+"total_exits": "166",
+"exit_rate": "47.8"
+},
+{
+"name": "/downloads/release/python-3133/",
+"unique_exits": "149",
+"total_exits": "158",
+"exit_rate": "45.3"
+},
+{
+"name": "/downloads/release/python-3146/",
+"unique_exits": "149",
+"total_exits": "171",
+"exit_rate": "41.4"
+},
+{
+"name": "/downloads/release/python-3124/",
+"unique_exits": "137",
+"total_exits": "150",
+"exit_rate": "38.6"
+},
+{
+"name": "/download/releases/2.7/",
+"unique_exits": "131",
+"total_exits": "137",
+"exit_rate": "64.3"
+},
+{
+"name": "/doc/essays/blurb/",
+"unique_exits": "128",
+"total_exits": "143",
+"exit_rate": "66.2"
+},
+{
+"name": "/download",
+"unique_exits": "126",
+"total_exits": "131",
+"exit_rate": "31.4"
+},
+{
+"name": "/downloads/release/python-379/",
+"unique_exits": "126",
+"total_exits": "139",
+"exit_rate": "46.5"
+},
+{
+"name": "/downloads/release/pymanager-263/",
+"unique_exits": "125",
+"total_exits": "131",
+"exit_rate": "83.4"
+},
+{
+"name": "/accounts/login/",
+"unique_exits": "124",
+"total_exits": "135",
+"exit_rate": "31.7"
+},
+{
+"name": "/download/releases/3.0/",
+"unique_exits": "124",
+"total_exits": "133",
+"exit_rate": "42.0"
+},
+{
+"name": "/downloads/release/python-3142/",
+"unique_exits": "123",
+"total_exits": "133",
+"exit_rate": "39.9"
+},
+{
+"name": "/psf/donations/",
+"unique_exits": "120",
+"total_exits": "127",
+"exit_rate": "42.2"
+},
+{
+"name": "/doc/av/",
+"unique_exits": "119",
+"total_exits": "126",
+"exit_rate": "52.7"
+},
+{
+"name": "/downloads/release/python-3132/",
+"unique_exits": "118",
+"total_exits": "127",
+"exit_rate": "42.8"
+},
+{
+"name": "/downloads/release/python-3137/",
+"unique_exits": "111",
+"total_exits": "120",
+"exit_rate": "47.4"
+},
+{
+"name": "/downloads/release/python-3126/",
+"unique_exits": "101",
+"total_exits": "109",
+"exit_rate": "45.0"
+},
+{
+"name": "/downloads/release/python-3151/",
+"unique_exits": "99",
+"total_exits": "101",
+"exit_rate": "34.0"
+},
+{
+"name": "/downloads/release/python-3145/",
+"unique_exits": "98",
+"total_exits": "101",
+"exit_rate": "42.4"
+},
+{
+"name": "/success-stories/category/business/",
+"unique_exits": "97",
+"total_exits": "98",
+"exit_rate": "48.0"
+},
+{
+"name": "/downloads/release/python-31310/",
+"unique_exits": "96",
+"total_exits": "105",
+"exit_rate": "41.7"
+},
+{
+"name": "/psf/membership/",
+"unique_exits": "95",
+"total_exits": "96",
+"exit_rate": "31.2"
+},
+{
+"name": "/downloads/release/python-3717/",
+"unique_exits": "93",
+"total_exits": "99",
+"exit_rate": "39.0"
+},
+{
+"name": "/downloads/release/python-3121/",
+"unique_exits": "92",
+"total_exits": "97",
+"exit_rate": "37.0"
+},
+{
+"name": "/success-stories/category/arts/",
+"unique_exits": "92",
+"total_exits": "93",
+"exit_rate": "47.4"
+},
+{
+"name": "/downloads/release/python-3144/",
+"unique_exits": "86",
+"total_exits": "86",
+"exit_rate": "43.7"
+},
+{
+"name": "/events/python-events/",
+"unique_exits": "85",
+"total_exits": "92",
+"exit_rate": "44.9"
+},
+{
+"name": "/success-stories/category/education/",
+"unique_exits": "83",
+"total_exits": "85",
+"exit_rate": "38.1"
+}
+]
