@@ -1,0 +1,982 @@
+[
+{
+"name": "San Jose",
+"visitors": "153"
+},
+{
+"name": "S\u00e3o Paulo",
+"visitors": "30"
+},
+{
+"name": "Rio de Janeiro",
+"visitors": "18"
+},
+{
+"name": "Bras\u00edlia",
+"visitors": "18"
+},
+{
+"name": "Hong Kong",
+"visitors": "14"
+},
+{
+"name": "Frankfurt am Main",
+"visitors": "12"
+},
+{
+"name": "Recife",
+"visitors": "10"
+},
+{
+"name": "Los Angeles",
+"visitors": "10"
+},
+{
+"name": "Tokyo",
+"visitors": "8"
+},
+{
+"name": "Luanda",
+"visitors": "8"
+},
+{
+"name": "Teresina",
+"visitors": "8"
+},
+{
+"name": "Manaus",
+"visitors": "6"
+},
+{
+"name": "Fortaleza",
+"visitors": "5"
+},
+{
+"name": "Salvador",
+"visitors": "5"
+},
+{
+"name": "Cuiab\u00e1",
+"visitors": "5"
+},
+{
+"name": "Belo Horizonte",
+"visitors": "5"
+},
+{
+"name": "Singapore",
+"visitors": "4"
+},
+{
+"name": "Sorocaba",
+"visitors": "4"
+},
+{
+"name": "Porto Alegre",
+"visitors": "4"
+},
+{
+"name": "Goi\u00e2nia",
+"visitors": "4"
+},
+{
+"name": "Curitiba",
+"visitors": "4"
+},
+{
+"name": "Campinas",
+"visitors": "4"
+},
+{
+"name": "Porto",
+"visitors": "3"
+},
+{
+"name": "S\u00e3o Lu\u00eds",
+"visitors": "3"
+},
+{
+"name": "Mossor\u00f3",
+"visitors": "3"
+},
+{
+"name": "Macei\u00f3",
+"visitors": "3"
+},
+{
+"name": "Jo\u00e3o Pessoa",
+"visitors": "3"
+},
+{
+"name": "Bel\u00e9m",
+"visitors": "3"
+},
+{
+"name": "Uberl\u00e2ndia",
+"visitors": "3"
+},
+{
+"name": "Sumar\u00e9",
+"visitors": "3"
+},
+{
+"name": "Pelotas",
+"visitors": "3"
+},
+{
+"name": "Osasco",
+"visitors": "3"
+},
+{
+"name": "Florian\u00f3polis",
+"visitors": "3"
+},
+{
+"name": "Embu",
+"visitors": "3"
+},
+{
+"name": "Aracaju",
+"visitors": "3"
+},
+{
+"name": "Ashburn",
+"visitors": "3"
+},
+{
+"name": "Council Bluffs",
+"visitors": "3"
+},
+{
+"name": "New York City",
+"visitors": "3"
+},
+{
+"name": "Walsall",
+"visitors": "2"
+},
+{
+"name": "Manchester",
+"visitors": "2"
+},
+{
+"name": "Rotterdam",
+"visitors": "2"
+},
+{
+"name": "Natal",
+"visitors": "2"
+},
+{
+"name": "Imperatriz",
+"visitors": "2"
+},
+{
+"name": "Crato",
+"visitors": "2"
+},
+{
+"name": "S\u00e3o Carlos",
+"visitors": "2"
+},
+{
+"name": "Santo Andr\u00e9",
+"visitors": "2"
+},
+{
+"name": "Santa Maria",
+"visitors": "2"
+},
+{
+"name": "Ribeir\u00e3o Preto",
+"visitors": "2"
+},
+{
+"name": "N/A",
+"visitors": "2"
+},
+{
+"name": "Nova Igua\u00e7u",
+"visitors": "2"
+},
+{
+"name": "Morrinhos",
+"visitors": "2"
+},
+{
+"name": "Maring\u00e1",
+"visitors": "2"
+},
+{
+"name": "Leopoldina",
+"visitors": "2"
+},
+{
+"name": "Lagoa Santa",
+"visitors": "2"
+},
+{
+"name": "Juiz de Fora",
+"visitors": "2"
+},
+{
+"name": "Joinville",
+"visitors": "2"
+},
+{
+"name": "Itapeva",
+"visitors": "2"
+},
+{
+"name": "Irec\u00ea",
+"visitors": "2"
+},
+{
+"name": "Ipatinga",
+"visitors": "2"
+},
+{
+"name": "Guarulhos",
+"visitors": "2"
+},
+{
+"name": "Chapec\u00f3",
+"visitors": "2"
+},
+{
+"name": "Catal\u00e3o",
+"visitors": "2"
+},
+{
+"name": "Bom Despacho",
+"visitors": "2"
+},
+{
+"name": "Barueri",
+"visitors": "2"
+},
+{
+"name": "San Diego",
+"visitors": "2"
+},
+{
+"name": "Doha",
+"visitors": "1"
+},
+{
+"name": "Odessa",
+"visitors": "1"
+},
+{
+"name": "Hyderabad",
+"visitors": "1"
+},
+{
+"name": "Dhaka",
+"visitors": "1"
+},
+{
+"name": "Mumbai",
+"visitors": "1"
+},
+{
+"name": "Nur-Sultan",
+"visitors": "1"
+},
+{
+"name": "Hanoi",
+"visitors": "1"
+},
+{
+"name": "Khon Kaen",
+"visitors": "1"
+},
+{
+"name": "N/A",
+"visitors": "1"
+},
+{
+"name": "Kuala Lumpur",
+"visitors": "1"
+},
+{
+"name": "Guangzhou",
+"visitors": "1"
+},
+{
+"name": "Hamamatsu",
+"visitors": "1"
+},
+{
+"name": "Sydney",
+"visitors": "1"
+},
+{
+"name": "Melbourne",
+"visitors": "1"
+},
+{
+"name": "Sacav\u00e9m",
+"visitors": "1"
+},
+{
+"name": "Odivelas",
+"visitors": "1"
+},
+{
+"name": "Marinha Grande",
+"visitors": "1"
+},
+{
+"name": "Lisbon",
+"visitors": "1"
+},
+{
+"name": "Cascais",
+"visitors": "1"
+},
+{
+"name": "Amadora",
+"visitors": "1"
+},
+{
+"name": "Bissau",
+"visitors": "1"
+},
+{
+"name": "Uxbridge",
+"visitors": "1"
+},
+{
+"name": "Stoke-on-Trent",
+"visitors": "1"
+},
+{
+"name": "Liverpool",
+"visitors": "1"
+},
+{
+"name": "Coventry",
+"visitors": "1"
+},
+{
+"name": "Blackpool",
+"visitors": "1"
+},
+{
+"name": "Santo Tirso",
+"visitors": "1"
+},
+{
+"name": "Rio Tinto",
+"visitors": "1"
+},
+{
+"name": "Maia",
+"visitors": "1"
+},
+{
+"name": "Aveiro",
+"visitors": "1"
+},
+{
+"name": "Venlo",
+"visitors": "1"
+},
+{
+"name": "Purmerend",
+"visitors": "1"
+},
+{
+"name": "Nijmegen",
+"visitors": "1"
+},
+{
+"name": "Hoogvliet",
+"visitors": "1"
+},
+{
+"name": "Doetinchem",
+"visitors": "1"
+},
+{
+"name": "Capelle aan den IJssel",
+"visitors": "1"
+},
+{
+"name": "Breda",
+"visitors": "1"
+},
+{
+"name": "Amsterdam",
+"visitors": "1"
+},
+{
+"name": "Posu\u0161je",
+"visitors": "1"
+},
+{
+"name": "Viana",
+"visitors": "1"
+},
+{
+"name": "Sobral",
+"visitors": "1"
+},
+{
+"name": "Santa Rita",
+"visitors": "1"
+},
+{
+"name": "Salgueiro",
+"visitors": "1"
+},
+{
+"name": "Picos",
+"visitors": "1"
+},
+{
+"name": "Paulo Afonso",
+"visitors": "1"
+},
+{
+"name": "Paulista",
+"visitors": "1"
+},
+{
+"name": "Parna\u00edba",
+"visitors": "1"
+},
+{
+"name": "Olinda",
+"visitors": "1"
+},
+{
+"name": "\u00d3bidos",
+"visitors": "1"
+},
+{
+"name": "Morada Nova",
+"visitors": "1"
+},
+{
+"name": "Macau",
+"visitors": "1"
+},
+{
+"name": "Luzil\u00e2ndia",
+"visitors": "1"
+},
+{
+"name": "Juazeiro do Norte",
+"visitors": "1"
+},
+{
+"name": "Jaic\u00f3s",
+"visitors": "1"
+},
+{
+"name": "Horizonte",
+"visitors": "1"
+},
+{
+"name": "Guarabira",
+"visitors": "1"
+},
+{
+"name": "Floriano",
+"visitors": "1"
+},
+{
+"name": "N/A",
+"visitors": "1"
+},
+{
+"name": "N/A",
+"visitors": "1"
+},
+{
+"name": "Cod\u00f3",
+"visitors": "1"
+},
+{
+"name": "Catol\u00e9 do Rocha",
+"visitors": "1"
+},
+{
+"name": "N/A",
+"visitors": "1"
+},
+{
+"name": "Campina Grande",
+"visitors": "1"
+},
+{
+"name": "N/A",
+"visitors": "1"
+},
+{
+"name": "Caic\u00f3",
+"visitors": "1"
+},
+{
+"name": "Buriti Bravo",
+"visitors": "1"
+},
+{
+"name": "Brejinho",
+"visitors": "1"
+},
+{
+"name": "N/A",
+"visitors": "1"
+},
+{
+"name": "Bela Cruz",
+"visitors": "1"
+},
+{
+"name": "Bacabal",
+"visitors": "1"
+},
+{
+"name": "Aragua\u00edna",
+"visitors": "1"
+},
+{
+"name": "Abaetetuba",
+"visitors": "1"
+},
+{
+"name": "Vit\u00f3ria da Conquista",
+"visitors": "1"
+},
+{
+"name": "Ven\u00e2ncio Aires",
+"visitors": "1"
+},
+{
+"name": "Valinhos",
+"visitors": "1"
+},
+{
+"name": "Urussanga",
+"visitors": "1"
+},
+{
+"name": "N/A",
+"visitors": "1"
+},
+{
+"name": "Ubatuba",
+"visitors": "1"
+},
+{
+"name": "Turmalina",
+"visitors": "1"
+},
+{
+"name": "Tr\u00eas Rios",
+"visitors": "1"
+},
+{
+"name": "Toledo",
+"visitors": "1"
+},
+{
+"name": "Timb\u00f3",
+"visitors": "1"
+},
+{
+"name": "Suzano",
+"visitors": "1"
+},
+{
+"name": "Sete Lagoas",
+"visitors": "1"
+},
+{
+"name": "Serrinha",
+"visitors": "1"
+},
+{
+"name": "Serra",
+"visitors": "1"
+},
+{
+"name": "Senhor do Bonfim",
+"visitors": "1"
+},
+{
+"name": "S\u00e3o Jos\u00e9 dos Campos",
+"visitors": "1"
+},
+{
+"name": "N/A",
+"visitors": "1"
+},
+{
+"name": "S\u00e3o Gon\u00e7alo",
+"visitors": "1"
+},
+{
+"name": "S\u00e3o Caetano do Sul",
+"visitors": "1"
+},
+{
+"name": "Santana de Parna\u00edba",
+"visitors": "1"
+},
+{
+"name": "Rio Claro",
+"visitors": "1"
+},
+{
+"name": "Ribeir\u00e3o das Neves",
+"visitors": "1"
+},
+{
+"name": "Registro",
+"visitors": "1"
+},
+{
+"name": "Queimados",
+"visitors": "1"
+},
+{
+"name": "Presidente Prudente",
+"visitors": "1"
+},
+{
+"name": "Ponta Por\u00e3",
+"visitors": "1"
+},
+{
+"name": "Ponta Grossa",
+"visitors": "1"
+},
+{
+"name": "Po\u00e1",
+"visitors": "1"
+},
+{
+"name": "Pilar do Sul",
+"visitors": "1"
+},
+{
+"name": "Petrolina de Goi\u00e1s",
+"visitors": "1"
+},
+{
+"name": "Penedo",
+"visitors": "1"
+},
+{
+"name": "Para\u00edso",
+"visitors": "1"
+},
+{
+"name": "Palho\u00e7a",
+"visitors": "1"
+},
+{
+"name": "Ouro Preto",
+"visitors": "1"
+},
+{
+"name": "Osvaldo Cruz",
+"visitors": "1"
+},
+{
+"name": "Nova Friburgo",
+"visitors": "1"
+},
+{
+"name": "Niter\u00f3i",
+"visitors": "1"
+},
+{
+"name": "Muria\u00e9",
+"visitors": "1"
+},
+{
+"name": "Marechal Floriano",
+"visitors": "1"
+},
+{
+"name": "Limeira",
+"visitors": "1"
+},
+{
+"name": "Jundia\u00ed",
+"visitors": "1"
+},
+{
+"name": "Jata\u00ed",
+"visitors": "1"
+},
+{
+"name": "Jacutinga",
+"visitors": "1"
+},
+{
+"name": "N/A",
+"visitors": "1"
+},
+{
+"name": "Itapira",
+"visitors": "1"
+},
+{
+"name": "Indaiatuba",
+"visitors": "1"
+},
+{
+"name": "Ibipor\u00e3",
+"visitors": "1"
+},
+{
+"name": "N/A",
+"visitors": "1"
+},
+{
+"name": "Goianira",
+"visitors": "1"
+},
+{
+"name": "N/A",
+"visitors": "1"
+},
+{
+"name": "Franca",
+"visitors": "1"
+},
+{
+"name": "Esplanada",
+"visitors": "1"
+},
+{
+"name": "Dourados",
+"visitors": "1"
+},
+{
+"name": "Divin\u00f3polis",
+"visitors": "1"
+},
+{
+"name": "Descalvado",
+"visitors": "1"
+},
+{
+"name": "Cotia",
+"visitors": "1"
+},
+{
+"name": "N/A",
+"visitors": "1"
+},
+{
+"name": "Congonhas",
+"visitors": "1"
+},
+{
+"name": "Colombo",
+"visitors": "1"
+},
+{
+"name": "C\u00edcero Dantas",
+"visitors": "1"
+},
+{
+"name": "Charqueada",
+"visitors": "1"
+},
+{
+"name": "N/A",
+"visitors": "1"
+},
+{
+"name": "Campo Grande",
+"visitors": "1"
+},
+{
+"name": "Campo Belo",
+"visitors": "1"
+},
+{
+"name": "Camb\u00e9",
+"visitors": "1"
+},
+{
+"name": "Ca\u00e7apava",
+"visitors": "1"
+},
+{
+"name": "Birigui",
+"visitors": "1"
+},
+{
+"name": "Bento Gon\u00e7alves",
+"visitors": "1"
+},
+{
+"name": "Bauru",
+"visitors": "1"
+},
+{
+"name": "Barreiras",
+"visitors": "1"
+},
+{
+"name": "Barbacena",
+"visitors": "1"
+},
+{
+"name": "Balne\u00e1rio Cambori\u00fa",
+"visitors": "1"
+},
+{
+"name": "Baependi",
+"visitors": "1"
+},
+{
+"name": "Arax\u00e1",
+"visitors": "1"
+},
+{
+"name": "Araruama",
+"visitors": "1"
+},
+{
+"name": "Araraquara",
+"visitors": "1"
+},
+{
+"name": "Americana",
+"visitors": "1"
+},
+{
+"name": "Tunapuna",
+"visitors": "1"
+},
+{
+"name": "Boa Vista",
+"visitors": "1"
+},
+{
+"name": "Medell\u00edn",
+"visitors": "1"
+},
+{
+"name": "Cabot",
+"visitors": "1"
+},
+{
+"name": "Lake Worth",
+"visitors": "1"
+},
+{
+"name": "Mount Dora",
+"visitors": "1"
+},
+{
+"name": "Atlanta",
+"visitors": "1"
+},
+{
+"name": "Pikesville",
+"visitors": "1"
+},
+{
+"name": "Burlington",
+"visitors": "1"
+},
+{
+"name": "Charlotte",
+"visitors": "1"
+},
+{
+"name": "Cincinnati",
+"visitors": "1"
+},
+{
+"name": "Dallas",
+"visitors": "1"
+},
+{
+"name": "Edinburg",
+"visitors": "1"
+},
+{
+"name": "Des Moines",
+"visitors": "1"
+},
+{
+"name": "Fall River",
+"visitors": "1"
+},
+{
+"name": "Queens",
+"visitors": "1"
+},
+{
+"name": "Alameda",
+"visitors": "1"
+},
+{
+"name": "San Marcos",
+"visitors": "1"
+},
+{
+"name": "Santa Clara",
+"visitors": "1"
+},
+{
+"name": "Boardman",
+"visitors": "1"
+},
+{
+"name": "Nepean",
+"visitors": "1"
+},
+{
+"name": "Ottawa",
+"visitors": "1"
+},
+{
+"name": "Vancouver",
+"visitors": "1"
+},
+{
+"name": "N/A",
+"visitors": "1"
+},
+{
+"name": "N/A",
+"visitors": "1"
+},
+{
+"name": "Parauapebas",
+"visitors": "1"
+},
+{
+"name": "N/A",
+"visitors": "1"
+},
+{
+"name": "Sim\u00f5es Filho",
+"visitors": "1"
+},
+{
+"name": "Sinop",
+"visitors": "1"
+},
+{
+"name": "N/A",
+"visitors": "1"
+},
+{
+"name": "N/A",
+"visitors": "1"
+}
+]
